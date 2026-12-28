@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Farhad Hossain — Frontend Developer &amp; UI Designer</title>
+  <meta name="description" content="Farhad Hossain is a frontend developer and UI designer in Jashore, Bangladesh, building fast, responsive websites and web apps with React, TypeScript and thoughtful design.">
+  <meta name="author" content="Farhad Hossain">
+  <meta name="theme-color" content="#0b0c0a">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Farhad Hossain — Portfolio">
+  <meta property="og:title" content="Farhad Hossain — Frontend Developer &amp; UI Designer">
+  <meta property="og:description" content="I design and build fast, responsive websites and web apps that people enjoy using.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/antonio-100_700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/instrument-sans-400_700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Farhad Hossain",
+    "jobTitle": "Frontend Developer & UI Designer",
+    "email": "mailto:hossainfarhad491@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Jashore", "addressRegion": "Khulna", "addressCountry": "BD" },
+    "sameAs": ["https://github.com/farhadhossain001", "https://www.facebook.com/farhadhossain.shanto.3"],
+    "knowsAbout": ["React", "JavaScript", "TypeScript", "HTML5", "CSS3", "UI/UX Design", "Web Performance"]
+  }
+  </script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.5c.65 5.4 4.6 9.35 10 10-5.4.65-9.35 4.6-10 10-.65-5.4-4.6-9.35-10-10 5.4-.65 9.35-4.6 10-10Z" fill="currentColor"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.2 7.5L3.5 20.5l1.4-4.6A8.4 8.4 0 1 1 20.5 11.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 9.2c.5 3 2.7 5.1 5.6 5.7l1.3-1.6-2-1.1-.9.8a4.6 4.6 0 0 1-2-2l.8-.9-1.1-2-1.7 1.1Z" fill="currentColor"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.8-5.7-6.8-11.1a6.8 6.8 0 0 1 13.6 0C18.8 15.3 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.8" r="2.4" fill="currentColor"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .6C5.7.6.6 5.7.6 12c0 5.1 3.3 9.4 7.8 10.9.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.8 18.3 5.1 18.3 5.1c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.6a11.4 11.4 0 0 0 7.8-10.9C23.4 5.7 18.3.6 12 .6Z" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.6 22v-8.1h2.7l.4-3.1h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.5c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.2H7.5v3.1h2.8V22h3.3Z" fill="currentColor"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8.5V7a2.5 2.5 0 0 0-2.5-2.5H7A2.5 2.5 0 0 0 4.5 7v6A2.5 2.5 0 0 0 7 15.5h1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.6 4.6L19 6.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pl__panels">
+    <span style="--d:0"></span><span style="--d:1"></span><span style="--d:2"></span><span style="--d:3"></span><span style="--d:4"></span>
+  </div>
+  <div class="pl__bg"><i class="pl__glow"></i></div>
+  <div class="pl__inner">
+    <div class="pl__top">
+      <span class="pl__mark">FH</span>
+      <span class="pl__meta"><i></i>Frontend Developer / UI Designer</span>
+    </div>
+
+    <div class="pl__stage">
+      <p class="pl__word pl__word--first">
+        <span class="pl__row pl__row--ghost"><span class="pl__ch" style="--i:0">F</span><span class="pl__ch" style="--i:1">A</span><span class="pl__ch" style="--i:2">R</span><span class="pl__ch" style="--i:3">H</span><span class="pl__ch" style="--i:4">A</span><span class="pl__ch" style="--i:5">D</span></span>
+        <span class="pl__row pl__row--fill"><span class="pl__ch" style="--i:0">F</span><span class="pl__ch" style="--i:1">A</span><span class="pl__ch" style="--i:2">R</span><span class="pl__ch" style="--i:3">H</span><span class="pl__ch" style="--i:4">A</span><span class="pl__ch" style="--i:5">D</span></span>
+        <i class="pl__scan"></i>
+      </p>
+      <p class="pl__word pl__word--last">
+        <span class="pl__row pl__row--ghost"><span class="pl__ch" style="--i:6">H</span><span class="pl__ch" style="--i:7">O</span><span class="pl__ch" style="--i:8">S</span><span class="pl__ch" style="--i:9">S</span><span class="pl__ch" style="--i:10">A</span><span class="pl__ch" style="--i:11">I</span><span class="pl__ch" style="--i:12">N</span></span>
+        <span class="pl__row pl__row--fill"><span class="pl__ch" style="--i:6">H</span><span class="pl__ch" style="--i:7">O</span><span class="pl__ch" style="--i:8">S</span><span class="pl__ch" style="--i:9">S</span><span class="pl__ch" style="--i:10">A</span><span class="pl__ch" style="--i:11">I</span><span class="pl__ch" style="--i:12">N</span></span>
+        <i class="pl__scan"></i>
+      </p>
+    </div>
+
+    <div class="pl__bottom">
+      <div class="pl__foot">
+        <span class="pl__status"><span class="pulse"></span><span id="preloaderStatus">Waking up pixels</span></span>
+        <span class="pl__count"><span id="preloaderCount">000</span><em>%</em></span>
+      </div>
+      <div class="pl__rail"><span id="preloaderBar"></span></div>
+    </div>
+  </div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true">
+  <span class="cursor__ring" id="cursorRing"><span class="cursor__label" id="cursorLabel">View</span></span>
+  <span class="cursor__dot" id="cursorDot"></span>
+</div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#home" title="Back to top">
+      <span class="brand__mark" aria-hidden="true">F</span>
+      <span class="brand__text"><strong>Farhad Hossain</strong><small>Frontend Developer</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a class="nav__link" href="#about">About</a>
+      <a class="nav__link" href="#skills">Skills</a>
+      <a class="nav__link" href="#work">Work</a>
+      <a class="nav__link" href="#process">Process</a>
+      <a class="nav__link" href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <span class="status" aria-hidden="true"><i></i>Available for work</span>
+      <a class="btn btn--lime btn--sm magnetic nav__cta" href="#contact"><span>Let's talk</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu">
+  <nav class="menu__nav" aria-label="Mobile">
+    <a class="menu__link" href="#about" style="--i:0"><span class="menu__num">01</span>About</a>
+    <a class="menu__link" href="#skills" style="--i:1"><span class="menu__num">02</span>Skills</a>
+    <a class="menu__link" href="#work" style="--i:2"><span class="menu__num">03</span>Work</a>
+    <a class="menu__link" href="#process" style="--i:3"><span class="menu__num">04</span>Process</a>
+    <a class="menu__link" href="#contact" style="--i:4"><span class="menu__num">06</span>Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <div><span class="menu__label">Say hello</span><a href="mailto:hossainfarhad491@gmail.com">hossainfarhad491@gmail.com</a></div>
+    <div><span class="menu__label">WhatsApp</span><a href="https://wa.me/8801993813413" target="_blank" rel="noopener">+880 1993-813413</a></div>
+  </div>
+  <span class="menu__word" aria-hidden="true">Farhad</span>
+</div>
+
+<main id="main">
+<section class="hero" id="home" aria-labelledby="heroTitle">
+  <div class="hero__pin">
+    <div class="hero__stage">
+      <div class="hero__bg" aria-hidden="true"><span class="hero__glow"></span></div>
+
+      <p class="hero__giant hero__giant--back" aria-hidden="true">
+        <span class="hero__ch" style="--i:0;--dir:-2.5">F</span><span class="hero__ch" style="--i:1;--dir:-1.5">A</span><span class="hero__ch" style="--i:2;--dir:-0.5">R</span><span class="hero__ch" style="--i:3;--dir:0.5">H</span><span class="hero__ch" style="--i:4;--dir:1.5">A</span><span class="hero__ch" style="--i:5;--dir:2.5">D</span>
+      </p>
+
+      <figure class="hero__portrait">
+        <img src="assets/hero-cutout.webp" alt="Farhad Hossain, frontend developer and UI designer" width="644" height="990" fetchpriority="high" decoding="async">
+      </figure>
+
+      <p class="hero__giant hero__giant--front" aria-hidden="true">
+        <span class="hero__ch" style="--i:0;--dir:-2.5">F</span><span class="hero__ch is-ghost" style="--i:1;--dir:-1.5">A</span><span class="hero__ch is-ghost" style="--i:2;--dir:-0.5">R</span><span class="hero__ch is-ghost" style="--i:3;--dir:0.5">H</span><span class="hero__ch is-ghost" style="--i:4;--dir:1.5">A</span><span class="hero__ch" style="--i:5;--dir:2.5">D</span>
+      </p>
+
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__copy">
+        <div class="hero__lead">
+          <p class="hero__label"><span class="hero__slash" aria-hidden="true">//</span>frontend developer · jashore, bd</p>
+          <h1 class="hero__title lines" id="heroTitle" style="--d:420ms" aria-label="Fast sites. Clean code. Real impact.">
+            <span class="line" style="--i:0"><span>Fast sites.</span></span>
+            <span class="line" style="--i:1"><span>Clean code.</span></span>
+            <span class="line hero__title-lime" style="--i:2"><span>Real impact.</span></span>
+          </h1>
+          <p class="hero__status"><span class="pulse"></span>Available for new projects</p>
+        </div>
+        <div class="hero__side">
+          <p class="hero__intro">Hi, I'm Farhad — a frontend developer and UI designer turning ideas into fast, responsive websites and web apps.</p>
+          <div class="hero__btns">
+            <a class="btn btn--lime magnetic" data-bubble href="#work"><span>View my work</span><svg class="ic" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+            <a class="btn btn--ghost magnetic" data-bubble href="#contact"><span>Start a project</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hero-stats">
+  <div class="wrap">
+    <div class="hero__stats" data-reveal>
+      <div class="stat"><span class="stat__num" data-count="3" data-suffix="+">3+</span><span class="stat__label">Years of experience</span></div>
+      <div class="stat"><span class="stat__num" data-count="50" data-suffix="+">50+</span><span class="stat__label">Projects completed</span></div>
+      <div class="stat"><span class="stat__num" data-count="100" data-suffix="%">100%</span><span class="stat__label">Client satisfaction</span></div>
+      <div class="stat"><span class="stat__num">24/7</span><span class="stat__label">Available to talk</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="marquee-band marquee-band--tilt" aria-hidden="true">
+  <div class="marquee marquee--outline">
+    <div class="marquee__track">
+      <div class="marquee__group">
+        <span class="marquee__item">Frontend engineering <svg class="ic marquee__star"><use href="#i-star"></use></svg></span>
+        <span class="marquee__item"><em>Thoughtful</em> UI design <svg class="ic marquee__star"><use href="#i-star"></use></svg></span>
+        <span class="marquee__item">Web development <svg class="ic marquee__star"><use href="#i-star"></use></svg></span>
+        <span class="marquee__item">Motion <em>&amp;</em> craft <svg class="ic marquee__star"><use href="#i-star"></use></svg></span>
+      </div>
+      <div class="marquee__group">
+        <span class="marquee__item">Frontend engineering <svg class="ic marquee__star"><use href="#i-star"></use></svg></span>
+        <span class="marquee__item"><em>Thoughtful</em> UI design <svg class="ic marquee__star"><use href="#i-star"></use></svg></span>
+        <span class="marquee__item">Web development <svg class="ic marquee__star"><use href="#i-star"></use></svg></span>
+        <span class="marquee__item">Motion <em>&amp;</em> craft <svg class="ic marquee__star"><use href="#i-star"></use></svg></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section about" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-head__num" data-reveal>(01)</span>
+      <h2 class="sec-head__title lines" id="aboutTitle" data-reveal>
+        <span class="line"><span>A developer who</span></span>
+        <span class="line"><span><em>cares about</em> the details</span></span>
+      </h2>
+      <p class="sec-head__note" data-reveal style="--d:160ms">A little about how I work and what I value.</p>
+    </header>
+
+    <div class="about__grid">
+      <div class="about__copy">
+        <p class="about__lead" data-reveal>I'm Farhad — a frontend developer and UI designer based in Jashore, Bangladesh. For the past three years I've been turning ideas into interfaces that look sharp, load fast and feel natural to use.</p>
+        <p data-reveal style="--d:100ms">What began as curiosity about how websites work grew into a career built on thoughtful design and clean, maintainable code. I enjoy the space where engineering meets design: choosing the right type scale, shaping a smooth interaction, then making sure it holds up on every screen.</p>
+        <p data-reveal style="--d:180ms">Whether I'm building a storefront, a dashboard or a portfolio, my goal stays the same — give people a product that is a pleasure to use from the first click.</p>
+        <ul class="about__values">
+          <li data-reveal style="--d:60ms"><span class="about__values-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg></span><span><strong>Clean code</strong><small>Readable, modular and easy to maintain.</small></span></li>
+          <li data-reveal style="--d:140ms"><span class="about__values-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg></span><span><strong>Responsive by default</strong><small>Designed for every screen, from phone to desktop.</small></span></li>
+          <li data-reveal style="--d:220ms"><span class="about__values-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg></span><span><strong>Performance minded</strong><small>Lean pages that load quickly and stay smooth.</small></span></li>
+        </ul>
+      </div>
+      <aside class="about__card" data-reveal style="--d:160ms" aria-label="Profile summary">
+        <div class="about__card-top">
+          <span class="mono">profile.json</span>
+          <span class="about__dot" aria-hidden="true"></span>
+        </div>
+        <dl class="about__facts">
+          <div><dt>Name</dt><dd>Farhad Hossain</dd></div>
+          <div><dt>Role</dt><dd>Frontend developer &amp; UI designer</dd></div>
+          <div><dt>Based in</dt><dd>Jashore, Khulna, Bangladesh</dd></div>
+          <div><dt>Experience</dt><dd>3+ years</dd></div>
+          <div><dt>Focus</dt><dd>React, TypeScript, UI engineering</dd></div>
+          <div><dt>Status</dt><dd><span class="pulse"></span>Open to new projects</dd></div>
+        </dl>
+        <a class="about__link" href="#work"><span>Explore selected work</span><svg class="ic" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section skills" id="skills" aria-labelledby="skillsTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-head__num" data-reveal>(02)</span>
+      <h2 class="sec-head__title lines" id="skillsTitle" data-reveal>
+        <span class="line"><span>Tools I use</span></span>
+        <span class="line"><span>to <em>build</em> with</span></span>
+      </h2>
+      <p class="sec-head__note" data-reveal style="--d:160ms">The technologies and tools behind my day-to-day work.</p>
+    </header>
+
+    <div class="skills__grid">
+      <div class="skill-group" data-reveal>
+        <h3 class="skill-group__title"><span class="mono">01</span>Frontend development</h3>
+        <ul class="meter-list">
+          <li class="meter" data-value="90"><div class="meter__head"><span>React</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+          <li class="meter" data-value="95"><div class="meter__head"><span>JavaScript</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+          <li class="meter" data-value="98"><div class="meter__head"><span>HTML5</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+          <li class="meter" data-value="96"><div class="meter__head"><span>CSS3</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+          <li class="meter" data-value="85"><div class="meter__head"><span>TypeScript</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+        </ul>
+      </div>
+      <div class="skill-group" data-reveal style="--d:140ms">
+        <h3 class="skill-group__title"><span class="mono">02</span>Workflow &amp; design</h3>
+        <ul class="meter-list">
+          <li class="meter" data-value="88"><div class="meter__head"><span>Git</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+          <li class="meter" data-value="92"><div class="meter__head"><span>VS Code</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+          <li class="meter" data-value="80"><div class="meter__head"><span>Figma</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+          <li class="meter" data-value="75"><div class="meter__head"><span>Webpack</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+          <li class="meter" data-value="90"><div class="meter__head"><span>SASS</span><span class="meter__val">0%</span></div><div class="meter__track"><span class="meter__fill"></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section work" id="work" aria-labelledby="workTitle">
+  <div class="wrap">
+    <header class="sec-head sec-head--row">
+      <div>
+        <span class="sec-head__num" data-reveal>(03)</span>
+        <h2 class="sec-head__title lines" id="workTitle" data-reveal>
+          <span class="line"><span>Selected <em>work</em></span></span>
+        </h2>
+      </div>
+      <p class="sec-head__note" data-reveal style="--d:160ms">Six recent builds — from storefronts and dashboards to a food-delivery interface. Each one shipped with care.</p>
+    </header>
+
+    <div class="filters" role="tablist" aria-label="Filter projects by category" data-reveal>
+      <button class="filter is-active" type="button" role="tab" aria-selected="true" data-filter="all">All <span>06</span></button>
+      <button class="filter" type="button" role="tab" aria-selected="false" data-filter="web">Web app <span>02</span></button>
+      <button class="filter" type="button" role="tab" aria-selected="false" data-filter="ecommerce">E-commerce <span>02</span></button>
+      <button class="filter" type="button" role="tab" aria-selected="false" data-filter="ui">UI/UX <span>01</span></button>
+      <button class="filter" type="button" role="tab" aria-selected="false" data-filter="portfolio">Portfolio <span>01</span></button>
+    </div>
+
+    <div class="work__grid" id="workGrid">
+      <article class="project" data-cat="ecommerce" data-reveal>
+        <figure class="project__media">
+          <div class="project__frame">
+            <img src="assets/work-novawear.jpg" alt="NovaWear fashion storefront with product grid" width="1200" height="800" loading="lazy" decoding="async">
+          </div>
+          <span class="project__num">01</span>
+          <span class="project__chip">E-commerce · 2024</span>
+        </figure>
+        <div class="project__body">
+          <div class="project__top"><h3>NovaWear</h3><span class="project__type">Fashion retail platform</span></div>
+          <p>An online clothing store with smart filtering, a persistent cart and a checkout flow that stays out of the shopper's way.</p>
+          <ul class="chips" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li></ul>
+          <div class="project__links">
+            <a class="btn btn--lime btn--sm magnetic" href="https://nova-wear-demo.vercel.app/" target="_blank" rel="noopener"><span>Live demo</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn--ghost btn--sm magnetic" href="https://github.com/farhadhossain001/NovaWear" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"></use></svg><span>Source</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="web" data-reveal style="--d:120ms">
+        <figure class="project__media">
+          <div class="project__frame">
+            <img src="assets/work-trackflow.jpg" alt="TrackFlow project management dashboard" width="1200" height="800" loading="lazy" decoding="async">
+          </div>
+          <span class="project__num">02</span>
+          <span class="project__chip">Web app · 2024</span>
+        </figure>
+        <div class="project__body">
+          <div class="project__top"><h3>TrackFlow</h3><span class="project__type">Project management tool</span></div>
+          <p>A workspace for planning sprints and tracking tasks, with boards, timelines and live updates that keep a team in sync.</p>
+          <ul class="chips" aria-label="Technologies"><li>React</li><li>Node.js</li><li>MySQL</li><li>Socket.io</li></ul>
+          <div class="project__links">
+            <a class="btn btn--lime btn--sm magnetic" href="https://track-flow-demo.vercel.app/" target="_blank" rel="noopener"><span>Live demo</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn--ghost btn--sm magnetic" href="https://github.com/farhadhossain001/TrackFlow" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"></use></svg><span>Source</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="ui" data-reveal>
+        <figure class="project__media">
+          <div class="project__frame">
+            <img src="assets/work-tastebite.jpg" alt="TasteBite food delivery interface" width="1200" height="800" loading="lazy" decoding="async">
+          </div>
+          <span class="project__num">03</span>
+          <span class="project__chip">UI/UX · 2023</span>
+        </figure>
+        <div class="project__body">
+          <div class="project__top"><h3>TasteBite</h3><span class="project__type">Food delivery interface</span></div>
+          <p>A mobile-first ordering experience built around mouth-watering menus, quick reorders and a checkout that takes seconds.</p>
+          <ul class="chips" aria-label="Technologies"><li>HTML</li><li>SCSS</li><li>JavaScript</li><li>Figma</li></ul>
+          <div class="project__links">
+            <a class="btn btn--lime btn--sm magnetic" href="https://taste-bite-demo.vercel.app/" target="_blank" rel="noopener"><span>Live demo</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn--ghost btn--sm magnetic" href="https://github.com/farhadhossain001/TasteBite" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"></use></svg><span>Source</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="portfolio" data-reveal style="--d:120ms">
+        <figure class="project__media">
+          <div class="project__frame">
+            <img src="assets/work-portfolio.jpg" alt="Creative Portfolio website homepage" width="1200" height="800" loading="lazy" decoding="async">
+          </div>
+          <span class="project__num">04</span>
+          <span class="project__chip">Portfolio · 2024</span>
+        </figure>
+        <div class="project__body">
+          <div class="project__top"><h3>Creative Portfolio</h3><span class="project__type">Personal portfolio website</span></div>
+          <p>A dark-themed personal site with animated section reveals and a project showcase that puts the work front and centre.</p>
+          <ul class="chips" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>AOS</li></ul>
+          <div class="project__links">
+            <a class="btn btn--lime btn--sm magnetic" href="https://my-demo-project-ashy.vercel.app/" target="_blank" rel="noopener"><span>Live demo</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn--ghost btn--sm magnetic" href="https://github.com/farhad-iptv/myprojectdemo" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"></use></svg><span>Source</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="web" data-reveal>
+        <figure class="project__media">
+          <div class="project__frame">
+            <img src="assets/work-weathernow.jpg" alt="WeatherNow weather dashboard showing forecast for London" width="1200" height="800" loading="lazy" decoding="async">
+          </div>
+          <span class="project__num">05</span>
+          <span class="project__chip">Web app · 2023</span>
+        </figure>
+        <div class="project__body">
+          <div class="project__top"><h3>WeatherNow</h3><span class="project__type">Weather dashboard app</span></div>
+          <p>A live weather app with city search, geolocation, a five-day forecast and instant switching between Celsius and Fahrenheit.</p>
+          <ul class="chips" aria-label="Technologies"><li>JavaScript</li><li>CSS3</li><li>OpenWeather API</li></ul>
+          <div class="project__links">
+            <a class="btn btn--lime btn--sm magnetic" href="https://weather-now-app-ten.vercel.app/" target="_blank" rel="noopener"><span>Live demo</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn--ghost btn--sm magnetic" href="https://github.com/farhadhossain001/WeatherNow" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"></use></svg><span>Source</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="ecommerce" data-reveal style="--d:120ms">
+        <figure class="project__media">
+          <div class="project__frame">
+            <img src="assets/work-techstore.svg" alt="TechStore electronics store concept cover" width="1200" height="800" loading="lazy" decoding="async">
+          </div>
+          <span class="project__num">06</span>
+          <span class="project__chip">E-commerce · 2023</span>
+        </figure>
+        <div class="project__body">
+          <div class="project__top"><h3>TechStore</h3><span class="project__type">Electronics e-commerce</span></div>
+          <p>An electronics storefront concept with side-by-side product comparison, customer reviews and a streamlined payment step.</p>
+          <ul class="chips" aria-label="Technologies"><li>Vue.js</li><li>Laravel</li><li>MySQL</li><li>Stripe</li></ul>
+          <div class="project__links">
+            <span class="project__note">Concept cover — demo currently offline</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="work__more" data-reveal>Have a project in mind? <a href="#contact">Tell me about it <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a></p>
+  </div>
+</section>
+
+<section class="section process" id="process" aria-labelledby="processTitle">
+  <div class="wrap">
+    <header class="sec-head sec-head--split">
+      <div>
+        <span class="sec-head__num" data-reveal>(04)</span>
+        <h2 class="sec-head__title lines" id="processTitle" data-reveal>
+          <span class="line"><span>From rough idea</span></span>
+          <span class="line"><span>to <em>shipped</em> product</span></span>
+        </h2>
+      </div>
+      <p class="sec-head__note" data-reveal style="--d:160ms">A calm, four-step process that keeps you in the loop and the project moving. No surprises, just steady progress.</p>
+    </header>
+
+    <ol class="steps">
+      <li class="step" data-reveal>
+        <span class="step__num">01</span>
+        <div class="step__body">
+          <h3>Listen &amp; scope</h3>
+          <p>We talk through your goals, audience and must-haves, then turn them into a clear scope and a realistic timeline.</p>
+        </div>
+        <span class="step__tag mono">Day 01</span>
+      </li>
+      <li class="step" data-reveal style="--d:90ms">
+        <span class="step__num">02</span>
+        <div class="step__body">
+          <h3>Design the flow</h3>
+          <p>Wireframes and UI concepts in Figma map every screen and state before a single line of code is written.</p>
+        </div>
+        <span class="step__tag mono">Design</span>
+      </li>
+      <li class="step" data-reveal style="--d:180ms">
+        <span class="step__num">03</span>
+        <div class="step__body">
+          <h3>Build in the open</h3>
+          <p>Clean, component-driven code with regular previews, so you can watch the product take shape and give feedback early.</p>
+        </div>
+        <span class="step__tag mono">Build</span>
+      </li>
+      <li class="step" data-reveal style="--d:270ms">
+        <span class="step__num">04</span>
+        <div class="step__body">
+          <h3>Test &amp; launch</h3>
+          <p>Cross-device checks, performance tuning and accessibility passes, then a smooth handover and launch.</p>
+        </div>
+        <span class="step__tag mono">Ship</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section services" id="services" aria-labelledby="servicesTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-head__num" data-reveal>(05)</span>
+      <h2 class="sec-head__title lines" id="servicesTitle" data-reveal>
+        <span class="line"><span>What I can</span></span>
+        <span class="line"><span><em>help you</em> with</span></span>
+      </h2>
+      <p class="sec-head__note" data-reveal style="--d:160ms">Pick one service — or combine a few for an end-to-end build.</p>
+    </header>
+
+    <div class="services__list">
+      <article class="service" data-reveal>
+        <span class="service__num mono">S.01</span>
+        <div class="service__main">
+          <h3>Frontend development</h3>
+          <p>Pixel-accurate interfaces built with React, TypeScript and modern CSS — fast, accessible and easy to maintain.</p>
+        </div>
+        <ul class="chips" aria-label="Included"><li>React</li><li>TypeScript</li><li>Tailwind / SCSS</li></ul>
+        <span class="service__arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"></use></svg></span>
+      </article>
+      <article class="service" data-reveal style="--d:90ms">
+        <span class="service__num mono">S.02</span>
+        <div class="service__main">
+          <h3>UI/UX design</h3>
+          <p>User flows, wireframes and polished high-fidelity screens in Figma, shaped around real people and their tasks.</p>
+        </div>
+        <ul class="chips" aria-label="Included"><li>Figma</li><li>Prototyping</li><li>Design systems</li></ul>
+        <span class="service__arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"></use></svg></span>
+      </article>
+      <article class="service" data-reveal style="--d:180ms">
+        <span class="service__num mono">S.03</span>
+        <div class="service__main">
+          <h3>Landing pages &amp; portfolios</h3>
+          <p>Distinctive, story-driven single pages with motion that adds meaning — built to load fast and convert well.</p>
+        </div>
+        <ul class="chips" aria-label="Included"><li>Motion</li><li>SEO basics</li><li>Responsive</li></ul>
+        <span class="service__arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"></use></svg></span>
+      </article>
+      <article class="service" data-reveal style="--d:270ms">
+        <span class="service__num mono">S.04</span>
+        <div class="service__main">
+          <h3>Website rescue &amp; polish</h3>
+          <p>Slow, dated or broken on mobile? I audit an existing site and fix layout, speed and usability issues.</p>
+        </div>
+        <ul class="chips" aria-label="Included"><li>Performance</li><li>Accessibility</li><li>Bug fixes</li></ul>
+        <span class="service__arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"></use></svg></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <header class="sec-head sec-head--center">
+      <span class="sec-head__num" data-reveal>(06)</span>
+      <h2 class="sec-head__title lines" id="contactTitle" data-reveal>
+        <span class="line"><span>Have an idea?</span></span>
+        <span class="line"><span>Let's make it <em>real</em></span></span>
+      </h2>
+      <p class="sec-head__note" data-reveal style="--d:160ms">Tell me what you're building and where you're stuck. I reply to every message within a day.</p>
+    </header>
+
+    <div class="contact__grid">
+      <div class="contact__form-wrap" data-reveal>
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cfName">Your name</label>
+            <input id="cfName" name="name" type="text" autocomplete="name" placeholder="Jane Doe" required minlength="2" aria-describedby="cfNameErr">
+            <span class="field__err" id="cfNameErr" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="cfEmail">Email address</label>
+            <input id="cfEmail" name="email" type="email" autocomplete="email" placeholder="jane@company.com" required aria-describedby="cfEmailErr">
+            <span class="field__err" id="cfEmailErr" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="cfTopic">What can I help with?</label>
+            <div class="select-wrap">
+              <select id="cfTopic" name="topic">
+                <option value="Frontend development">Frontend development</option>
+                <option value="UI/UX design">UI/UX design</option>
+                <option value="Landing page / portfolio">Landing page or portfolio</option>
+                <option value="Website rescue & polish">Website rescue &amp; polish</option>
+                <option value="Something else">Something else</option>
+              </select>
+              <svg class="ic" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+            </div>
+          </div>
+          <div class="field field--full">
+            <label for="cfMsg">Project details</label>
+            <textarea id="cfMsg" name="message" rows="4" placeholder="A few lines about your project, timeline and budget range…" required minlength="10" aria-describedby="cfMsgErr"></textarea>
+            <span class="field__err" id="cfMsgErr" aria-live="polite"></span>
+          </div>
+          <div class="field--full contact__submit">
+            <button class="btn btn--lime magnetic" type="submit"><span>Send message</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            <p class="contact__hint">This opens your email app with everything pre-filled — or just <a href="mailto:hossainfarhad491@gmail.com">email me directly</a>.</p>
+          </div>
+        </form>
+        <div class="contact__sent" id="contactSent" role="status" aria-live="polite" hidden>
+          <span class="contact__sent-ic" aria-hidden="true"><svg class="ic"><use href="#i-check"></use></svg></span>
+          <h3>Your email app should be opening now</h3>
+          <p>If nothing happened, write to <a href="mailto:hossainfarhad491@gmail.com">hossainfarhad491@gmail.com</a> — the message is ready to copy below.</p>
+          <pre class="contact__preview" id="contactPreview" tabindex="0" aria-label="Prepared message"></pre>
+          <div class="contact__sent-actions">
+            <a class="btn btn--lime btn--sm magnetic" id="contactMailto" href="mailto:hossainfarhad491@gmail.com"><span>Open email app</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <button class="btn btn--ghost btn--sm magnetic" id="contactCopy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"></use></svg><span>Copy message</span></button>
+            <button class="btn btn--ghost btn--sm magnetic" id="contactEdit" type="button"><span>Edit message</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact__side">
+        <a class="contact-card contact-card--mail" href="mailto:hossainfarhad491@gmail.com" data-reveal style="--d:80ms">
+          <span class="contact-card__ic" aria-hidden="true"><svg class="ic"><use href="#i-mail"></use></svg></span>
+          <span class="contact-card__text"><small>Email me</small><strong>hossainfarhad491@gmail.com</strong></span>
+          <span class="contact-card__arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="contact-card contact-card--wa" href="https://wa.me/8801993813413" target="_blank" rel="noopener" data-reveal style="--d:160ms">
+          <span class="contact-card__ic" aria-hidden="true"><svg class="ic"><use href="#i-chat"></use></svg></span>
+          <span class="contact-card__text"><small>WhatsApp me</small><strong>+880 1993-813413</strong></span>
+          <span class="contact-card__arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <div class="contact-card contact-card--loc" data-reveal style="--d:240ms">
+          <span class="contact-card__ic" aria-hidden="true"><svg class="ic"><use href="#i-pin"></use></svg></span>
+          <span class="contact-card__text"><small>Based in</small><strong>Jashore, Khulna, Bangladesh</strong></span>
+          <span class="contact-card__badge">GMT+6 · <span id="localTime">--:--</span></span>
+        </div>
+        <ul class="contact__perks" data-reveal style="--d:320ms">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>Replies within 24 hours</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>Free 20-minute discovery call</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>Clear, fixed-scope quotes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer" aria-labelledby="footerTitle">
+  <div class="wrap">
+    <div class="footer__cta" data-reveal>
+      <p class="footer__kicker"><span class="pulse"></span>Open for freelance &amp; full-time roles</p>
+      <h2 class="footer__title lines" id="footerTitle">
+        <span class="line"><span>Let's build something</span></span>
+        <span class="line"><span><em>worth</em> sharing.</span></span>
+      </h2>
+      <a class="footer__mail" href="mailto:hossainfarhad491@gmail.com"><span class="footer__mail-text">hossainfarhad491@gmail.com</span><span class="footer__mail-ic" aria-hidden="true"><svg class="ic"><use href="#i-arrow"></use></svg></span></a>
+    </div>
+
+    <div class="footer__bar">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true">F</span>
+        <div><strong>Farhad Hossain</strong><small>Frontend Developer &amp; UI Designer · Jashore, Bangladesh</small></div>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://github.com/farhadhossain001" target="_blank" rel="noopener" aria-label="Farhad Hossain on GitHub"><svg class="ic"><use href="#i-github"></use></svg></a>
+        <a href="https://www.facebook.com/farhadhossain.shanto.3" target="_blank" rel="noopener" aria-label="Farhad Hossain on Facebook"><svg class="ic"><use href="#i-fb"></use></svg></a>
+        <a href="mailto:hossainfarhad491@gmail.com" aria-label="Email Farhad Hossain"><svg class="ic"><use href="#i-mail"></use></svg></a>
+        <a href="https://wa.me/8801993813413" target="_blank" rel="noopener" aria-label="Message Farhad Hossain on WhatsApp"><svg class="ic"><use href="#i-chat"></use></svg></a>
+      </div>
+    </div>
+
+    <div class="footer__legal">
+      <p>© <span id="year">2026</span> Farhad Hossain. All rights reserved.</p>
+      <p class="footer__clock"><span class="pulse"></span>Local time in Jashore <strong id="footerClock">--:--:--</strong></p>
+      <p>Designed &amp; built with care — no templates, no page builders.</p>
+    </div>
+  </div>
+  <span class="footer__word" aria-hidden="true">FARHAD</span>
+</footer>
+
+<button class="totop magnetic" id="toTop" type="button" aria-label="Back to top">
+  <svg class="ic" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
